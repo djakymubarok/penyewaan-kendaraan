@@ -1,0 +1,7 @@
+
+services:
+  app:
+    image: golang:1.27
+    working_dir: /app
+    volumes:
+      - .:/app
